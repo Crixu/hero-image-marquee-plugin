@@ -1,0 +1,130 @@
+.hero-image-marquee {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	isolation: isolate;
+	background-color: #010210;
+}
+
+.hero-image-marquee__background {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	z-index: 0;
+	display: flex;
+	gap: 1.25rem;
+	padding: 0 1rem;
+}
+
+.hero-image-marquee.is-tilt-flat .hero-image-marquee__background {
+	transform: rotate( var( --hero-image-marquee-angle, 28deg ) ) scale( 2.2 );
+}
+
+.hero-image-marquee.is-tilt-3d .hero-image-marquee__background {
+	transform: rotateX( calc( var( --hero-image-marquee-angle, 28deg ) * 1.0714 ) )
+		rotateY( calc( var( --hero-image-marquee-angle, 28deg ) * -0.5357 ) )
+		rotate( var( --hero-image-marquee-angle, 28deg ) )
+		scale( 1.8 )
+		perspective( 980px );
+}
+
+.hero-image-marquee__column {
+	position: relative;
+	flex: 1 1 0;
+	min-width: 0;
+	height: 100%;
+	overflow: hidden;
+}
+
+.hero-image-marquee__track {
+	display: grid;
+	gap: 1.25rem;
+	animation: hero-image-marquee-up var( --hero-image-marquee-speed, 30s ) linear infinite;
+	will-change: transform;
+}
+
+.hero-image-marquee__column--down .hero-image-marquee__track {
+	animation-name: hero-image-marquee-down;
+}
+
+.hero-image-marquee__column:nth-child( 3n + 1 ) .hero-image-marquee__track {
+	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.15 );
+}
+
+.hero-image-marquee__column:nth-child( 3n + 2 ) .hero-image-marquee__track {
+	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.6 );
+}
+
+.hero-image-marquee__column:nth-child( 3n + 3 ) .hero-image-marquee__track {
+	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.35 );
+}
+
+.hero-image-marquee__list {
+	display: grid;
+	gap: 1.25rem;
+}
+
+.hero-image-marquee__item {
+	aspect-ratio: 16 / 9;
+	border-radius: 0.75rem;
+	overflow: hidden;
+}
+
+.hero-image-marquee__image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+@keyframes hero-image-marquee-up {
+	from {
+		transform: translateY( 0 );
+	}
+	to {
+		transform: translateY( -50% );
+	}
+}
+
+@keyframes hero-image-marquee-down {
+	from {
+		transform: translateY( -50% );
+	}
+	to {
+		transform: translateY( 0 );
+	}
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.hero-image-marquee__track {
+		animation: none;
+	}
+}
+
+.hero-image-marquee__overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+
+.hero-image-marquee__content {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 4rem 1.5rem;
+	text-align: center;
+	color: #fff;
+}
+
+.hero-image-marquee .components-placeholder {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	height: 100%;
+}
