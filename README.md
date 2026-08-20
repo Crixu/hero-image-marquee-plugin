@@ -10,6 +10,10 @@ More plugins: [crixu.blog/plugins](https://crixu.blog/plugins/)
 | --- | --- | --- |
 | ![3D tilt](assets/screenshot-1.png) | ![Flat 2D tilt](assets/screenshot-2.png) | ![No tilt](assets/screenshot-3.png) |
 
+Auto-scroll in motion: [assets/hero-marquee.gif](assets/hero-marquee.gif)
+
+![Hero Image Marquee auto-scrolling](assets/hero-marquee.gif)
+
 ## Features
 
 - Full-bleed hero background built from images you select in the block editor
