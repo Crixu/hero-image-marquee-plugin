@@ -2,6 +2,14 @@
 
 A Gutenberg block for WordPress that renders a full-bleed hero background of tilted, endlessly auto-scrolling image columns with an adjustable overlay, Cover-block style. Place any blocks on top of it.
 
+More plugins: [crixu.blog/plugins](https://crixu.blog/plugins/)
+
+## Screenshots
+
+| 3D tilt | Flat 2D tilt | No tilt |
+| --- | --- | --- |
+| ![3D tilt](assets/screenshot-1.png) | ![Flat 2D tilt](assets/screenshot-2.png) | ![No tilt](assets/screenshot-3.png) |
+
 ## Features
 
 - Full-bleed hero background built from images you select in the block editor

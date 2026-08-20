@@ -1,5 +1,6 @@
 === Hero Image Marquee ===
 Contributors: crixu
+Plugin URI: https://crixu.blog/plugins/
 Tags: block, gutenberg, hero, gallery, marquee
 Requires at least: 6.3
 Tested up to: 6.7
@@ -39,7 +40,9 @@ The block works with any number of images; fewer than the columns × 6 minimum a
 
 == Screenshots ==
 
-1. A hero block with a 3D tilted, auto-scrolling image background and overlay.
+1. 3D tilt — the default perspective-tilted, auto-scrolling image mosaic with overlay.
+2. Flat 2D tilt — the same block with a flat rotation instead of a 3D perspective.
+3. No tilt — images scroll straight up/down with no rotation.
 
 == Changelog ==
 
