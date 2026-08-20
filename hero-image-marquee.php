@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hero Image Marquee
  * Plugin URI: https://crixu.blog/plugins/
- * Description: A Gutenberg hero block with a tilted, endlessly auto-scrolling image mosaic background and a Cover-block-style overlay. Place any blocks on top.
+ * Description: Full-bleed hero sections with a parallax-style tilted, auto-scrolling image gallery background and a Cover-block-style overlay. Place any blocks on top.
  * Version: 1.0.0
  * Requires at least: 6.3
  * Requires PHP: 7.4

@@ -1,6 +1,6 @@
 # Hero Image Marquee
 
-A Gutenberg block for WordPress that renders a full-bleed hero background of tilted, endlessly auto-scrolling image columns with an adjustable overlay, Cover-block style. Place any blocks on top of it.
+A Gutenberg block for WordPress that renders a full-bleed hero background of tilted, endlessly auto-scrolling image gallery columns (a parallax-style background slider) with an adjustable, Cover-block-style overlay. Place any blocks on top of it.
 
 More plugins: [crixu.blog/plugins](https://crixu.blog/plugins/)
 
