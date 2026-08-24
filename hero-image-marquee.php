@@ -1,12 +1,13 @@
 <?php
 /**
  * Plugin Name: Hero Image Marquee
- * Plugin URI: https://crixu.blog/plugins/
+ * Plugin URI: https://github.com/crixu/hero-image-marquee-plugin
  * Description: Full-bleed hero sections with a parallax-style tilted, auto-scrolling image gallery background and a Cover-block-style overlay. Place any blocks on top.
  * Version: 1.0.0
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: Lucas Radke
+ * Author URI: https://crixu.blog/plugins/
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: hero-image-marquee
