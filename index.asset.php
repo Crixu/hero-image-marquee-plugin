@@ -8,5 +8,5 @@ return array(
 		'wp-data',
 		'wp-i18n',
 	),
-	'version'      => HERO_IMAGE_MARQUEE_VERSION,
+	'version'      => CRIXU_TILTWALL_VERSION,
 );

@@ -17,7 +17,7 @@
 	var __ = i18n.__;
 
 	/**
-	 * Mirrors hero_image_marquee_distribute_images() in the PHP renderer so the
+	 * Mirrors crixu_tiltwall_distribute_images() in the PHP renderer so the
 	 * editor preview matches the front end. Cycles images so every column has
 	 * at least PER_COLUMN_MIN items even if fewer images were selected.
 	 */
@@ -48,7 +48,7 @@
 		return buckets;
 	}
 
-	registerBlockType( 'hero-image-marquee/hero', {
+	registerBlockType( 'crixu/tiltwall', {
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;
@@ -78,10 +78,10 @@
 				tiltStyle === 'flat' ? ' is-tilt-flat' : tiltStyle === '3d' ? ' is-tilt-3d' : '';
 
 			var blockProps = useBlockProps( {
-				className: 'hero-image-marquee' + tiltClass,
+				className: 'crixu-tiltwall' + tiltClass,
 				style: {
 					minHeight: minHeight + minHeightUnit,
-					'--hero-image-marquee-angle': tiltAngle + 'deg',
+					'--crixu-tiltwall-angle': tiltAngle + 'deg',
 				},
 			} );
 
@@ -111,8 +111,8 @@
 							Button,
 							{ variant: 'primary', onClick: obj.open },
 							mediaIds.length
-								? __( 'Edit Images', 'hero-image-marquee' )
-								: __( 'Select Images', 'hero-image-marquee' )
+								? __( 'Edit Images', 'crixu-tiltwall' )
+								: __( 'Select Images', 'crixu-tiltwall' )
 						);
 					},
 				} )
@@ -126,7 +126,7 @@
 					{},
 					el(
 						PanelBody,
-						{ title: __( 'Images', 'hero-image-marquee' ) },
+						{ title: __( 'Images', 'crixu-tiltwall' ) },
 						mediaUploadButton,
 						mediaIds.length
 							? el(
@@ -134,15 +134,15 @@
 									{ className: 'description' },
 									mediaIds.length +
 										' ' +
-										__( 'images selected', 'hero-image-marquee' )
+										__( 'images selected', 'crixu-tiltwall' )
 							  )
 							: null
 					),
 					el(
 						PanelBody,
-						{ title: __( 'Layout', 'hero-image-marquee' ) },
+						{ title: __( 'Layout', 'crixu-tiltwall' ) },
 						el( RangeControl, {
-							label: __( 'Columns', 'hero-image-marquee' ),
+							label: __( 'Columns', 'crixu-tiltwall' ),
 							value: columns,
 							min: 3,
 							max: 6,
@@ -151,12 +151,12 @@
 							},
 						} ),
 						el( SelectControl, {
-							label: __( 'Tilt style', 'hero-image-marquee' ),
+							label: __( 'Tilt style', 'crixu-tiltwall' ),
 							value: tiltStyle,
 							options: [
-								{ label: __( 'None', 'hero-image-marquee' ), value: 'none' },
-								{ label: __( 'Flat (2D)', 'hero-image-marquee' ), value: 'flat' },
-								{ label: __( '3D', 'hero-image-marquee' ), value: '3d' },
+								{ label: __( 'None', 'crixu-tiltwall' ), value: 'none' },
+								{ label: __( 'Flat (2D)', 'crixu-tiltwall' ), value: 'flat' },
+								{ label: __( '3D', 'crixu-tiltwall' ), value: '3d' },
 							],
 							onChange: function ( value ) {
 								var nextAngle = tiltAngle;
@@ -168,7 +168,7 @@
 						} ),
 						tiltStyle !== 'none'
 							? el( RangeControl, {
-									label: __( 'Tilt angle', 'hero-image-marquee' ),
+									label: __( 'Tilt angle', 'crixu-tiltwall' ),
 									value: tiltAngle,
 									min: angleRange.min,
 									max: angleRange.max,
@@ -178,7 +178,7 @@
 							  } )
 							: null,
 						el( RangeControl, {
-							label: __( 'Scroll speed (seconds per loop)', 'hero-image-marquee' ),
+							label: __( 'Scroll speed (seconds per loop)', 'crixu-tiltwall' ),
 							value: speed,
 							min: 10,
 							max: 60,
@@ -187,7 +187,7 @@
 							},
 						} ),
 						el( RangeControl, {
-							label: __( 'Minimum height (vh)', 'hero-image-marquee' ),
+							label: __( 'Minimum height (vh)', 'crixu-tiltwall' ),
 							value: minHeight,
 							min: 40,
 							max: 100,
@@ -199,19 +199,19 @@
 					el(
 						PanelColorSettings,
 						{
-							title: __( 'Overlay', 'hero-image-marquee' ),
+							title: __( 'Overlay', 'crixu-tiltwall' ),
 							colorSettings: [
 								{
 									value: overlayColor,
 									onChange: function ( value ) {
 										setAttributes( { overlayColor: value || '#010210' } );
 									},
-									label: __( 'Overlay Color', 'hero-image-marquee' ),
+									label: __( 'Overlay Color', 'crixu-tiltwall' ),
 								},
 							],
 						},
 						el( RangeControl, {
-							label: __( 'Overlay Opacity', 'hero-image-marquee' ),
+							label: __( 'Overlay Opacity', 'crixu-tiltwall' ),
 							value: dimRatio,
 							min: 0,
 							max: 100,
@@ -228,8 +228,8 @@
 					el(
 						'div',
 						{
-							className: 'hero-image-marquee__background',
-							style: { '--hero-image-marquee-speed': speed + 's' },
+							className: 'crixu-tiltwall__background',
+							style: { '--crixu-tiltwall-speed': speed + 's' },
 						},
 						mediaIds.length
 							? buckets.map( function ( bucket, columnIndex ) {
@@ -237,27 +237,27 @@
 										'div',
 										{
 											className:
-												'hero-image-marquee__column hero-image-marquee__column--' +
+												'crixu-tiltwall__column crixu-tiltwall__column--' +
 												( columnIndex % 2 === 0 ? 'up' : 'down' ),
 											key: columnIndex,
 										},
 										el(
 											'div',
-											{ className: 'hero-image-marquee__track' },
+											{ className: 'crixu-tiltwall__track' },
 											[ 0, 1 ].map( function ( dup ) {
 												return el(
 													'div',
-													{ className: 'hero-image-marquee__list', key: dup },
+													{ className: 'crixu-tiltwall__list', key: dup },
 													bucket.map( function ( image, itemIndex ) {
 														return image && image.source_url
 															? el(
 																	'div',
 																	{
-																		className: 'hero-image-marquee__item',
+																		className: 'crixu-tiltwall__item',
 																		key: itemIndex,
 																	},
 																	el( 'img', {
-																		className: 'hero-image-marquee__image',
+																		className: 'crixu-tiltwall__image',
 																		src: image.source_url,
 																		alt: image.alt_text || '',
 																	} )
@@ -273,22 +273,22 @@
 									Placeholder,
 									{
 										icon: 'images-alt2',
-										label: __( 'Hero Image Marquee', 'hero-image-marquee' ),
+										label: __( 'Tiltwall', 'crixu-tiltwall' ),
 										instructions: __(
 											'Select images in the sidebar to enable the auto-scrolling background.',
-											'hero-image-marquee'
+											'crixu-tiltwall'
 										),
 									},
 									mediaUploadButton
 							  )
 					),
 					el( 'div', {
-						className: 'hero-image-marquee__overlay',
+						className: 'crixu-tiltwall__overlay',
 						style: { backgroundColor: overlayColor, opacity: dimRatio / 100 },
 					} ),
 					el(
 						'div',
-						{ className: 'hero-image-marquee__content' },
+						{ className: 'crixu-tiltwall__content' },
 						el( InnerBlocks, { templateLock: false } )
 					)
 				)

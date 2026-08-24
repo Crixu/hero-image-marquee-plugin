@@ -1,6 +1,6 @@
 <?php
 /**
- * Server-side render for hero-image-marquee/hero.
+ * Server-side render for crixu-tiltwall/hero.
  *
  * @var array    $attributes Block attributes.
  * @var string   $content    Rendered inner blocks markup.
@@ -27,7 +27,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		? array_map( 'absint', $attributes['mediaIds'] )
 		: array();
 
-	$wrapper_classes = array( 'hero-image-marquee' );
+	$wrapper_classes = array( 'crixu-tiltwall' );
 	if ( 'flat' === $tilt_style ) {
 		$wrapper_classes[] = 'is-tilt-flat';
 	} elseif ( '3d' === $tilt_style ) {
@@ -35,7 +35,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	}
 
 	$wrapper_style = sprintf(
-		'min-height:%d%s;--hero-image-marquee-speed:%ds;--hero-image-marquee-angle:%sdeg;',
+		'min-height:%d%s;--crixu-tiltwall-speed:%ds;--crixu-tiltwall-angle:%sdeg;',
 		$min_height,
 		esc_attr( $min_height_unit ),
 		$speed,
@@ -49,18 +49,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 		)
 	);
 
-	$columns = hero_image_marquee_distribute_images( $media_ids, $columns_count );
+	$columns = crixu_tiltwall_distribute_images( $media_ids, $columns_count );
 	?>
 <div <?php echo $wrapper_attributes; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<?php if ( ! empty( $media_ids ) ) : ?>
-	<div class="hero-image-marquee__background" aria-hidden="true">
+	<div class="crixu-tiltwall__background" aria-hidden="true">
 		<?php foreach ( $columns as $column_index => $column_ids ) : ?>
-			<div class="hero-image-marquee__column hero-image-marquee__column--<?php echo ( 0 === $column_index % 2 ) ? 'up' : 'down'; ?>">
-				<div class="hero-image-marquee__track">
+			<div class="crixu-tiltwall__column crixu-tiltwall__column--<?php echo ( 0 === $column_index % 2 ) ? 'up' : 'down'; ?>">
+				<div class="crixu-tiltwall__track">
 					<?php for ( $dup = 0; $dup < 2; $dup++ ) : ?>
-						<div class="hero-image-marquee__list">
+						<div class="crixu-tiltwall__list">
 							<?php foreach ( $column_ids as $attachment_id ) : ?>
-								<div class="hero-image-marquee__item">
+								<div class="crixu-tiltwall__item">
 									<?php
 									echo wp_get_attachment_image(
 										$attachment_id,
@@ -68,7 +68,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 										false,
 										array(
 											'loading' => 'lazy',
-											'class'   => 'hero-image-marquee__image',
+											'class'   => 'crixu-tiltwall__image',
 										)
 									);
 									?>
@@ -82,9 +82,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	</div>
 	<?php endif; ?>
 
-	<div class="hero-image-marquee__overlay" style="background-color:<?php echo esc_attr( $overlay_color ); ?>;opacity:<?php echo esc_attr( $dim_ratio / 100 ); ?>;"></div>
+	<div class="crixu-tiltwall__overlay" style="background-color:<?php echo esc_attr( $overlay_color ); ?>;opacity:<?php echo esc_attr( $dim_ratio / 100 ); ?>;"></div>
 
-	<div class="hero-image-marquee__content">
+	<div class="crixu-tiltwall__content">
 		<?php echo $content; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 	</div>
 </div>

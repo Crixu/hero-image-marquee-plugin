@@ -1,4 +1,4 @@
-=== Hero Image Marquee ===
+=== Crixu Tiltwall ===
 Contributors: crixu
 Plugin URI: https://github.com/crixu/hero-image-marquee-plugin
 Tags: hero, gallery block, background slider, parallax, cover block alternative
@@ -13,7 +13,7 @@ Full-bleed hero sections with a parallax-style tilted image gallery background t
 
 == Description ==
 
-Hero Image Marquee adds a full-bleed hero block for the block editor whose background is a scrolling image gallery — your photos arranged into columns that auto-scroll endlessly, alternating direction, with an optional flat or 3D parallax-style tilt. A Cover-block-style color overlay sits on top, and any inner blocks (headings, buttons, paragraphs, etc.) render above that, just like the core Cover block.
+Crixu Tiltwall adds a full-bleed hero block for the block editor whose background is a scrolling image gallery — your photos arranged into columns that auto-scroll endlessly, alternating direction, with an optional flat or 3D parallax-style tilt. A Cover-block-style color overlay sits on top, and any inner blocks (headings, buttons, paragraphs, etc.) render above that, just like the core Cover block.
 
 Use it to build an eye-catching hero section, header, or landing page background without a page builder — a lightweight alternative to the Cover block for sites that want a moving, gallery-driven backdrop instead of a single static image or video.
 
@@ -27,9 +27,9 @@ Use it to build an eye-catching hero section, header, or landing page background
 
 == Installation ==
 
-1. Upload the plugin files to `wp-content/plugins/hero-image-marquee`, or install directly through the WordPress plugins screen.
+1. Upload the plugin files to `wp-content/plugins/crixu-tiltwall`, or install directly through the WordPress plugins screen.
 2. Activate the plugin through the 'Plugins' screen in WordPress.
-3. Add the "Hero Image Marquee" block from the block inserter (category: Design).
+3. Add the "Tiltwall" block from the block inserter (category: Design).
 
 == Frequently Asked Questions ==
 

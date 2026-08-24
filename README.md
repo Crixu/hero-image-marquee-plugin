@@ -1,4 +1,4 @@
-# Hero Image Marquee
+# Crixu Tiltwall
 
 A Gutenberg block for WordPress that renders a full-bleed hero background of tilted, endlessly auto-scrolling image gallery columns (a parallax-style background slider) with an adjustable, Cover-block-style overlay. Place any blocks on top of it.
 
@@ -12,7 +12,7 @@ More plugins: [crixu.blog/plugins](https://crixu.blog/plugins/)
 
 Auto-scroll in motion: [assets/hero-marquee.gif](assets/hero-marquee.gif)
 
-![Hero Image Marquee auto-scrolling](assets/hero-marquee.gif)
+![Crixu Tiltwall auto-scrolling](assets/hero-marquee.gif)
 
 ## Features
 
@@ -26,9 +26,9 @@ Auto-scroll in motion: [assets/hero-marquee.gif](assets/hero-marquee.gif)
 
 ## Installation
 
-1. Download or clone this repository into `wp-content/plugins/hero-image-marquee`.
-2. Activate **Hero Image Marquee** from the Plugins screen in wp-admin.
-3. Add the **Hero Image Marquee** block from the block inserter (category: Design).
+1. Download or clone this repository into `wp-content/plugins/crixu-tiltwall`.
+2. Activate **Crixu Tiltwall** from the Plugins screen in wp-admin.
+3. Add the **Tiltwall** block from the block inserter (category: Design).
 
 ## Usage
 

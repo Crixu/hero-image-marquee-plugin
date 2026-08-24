@@ -1,13 +1,13 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "hero-image-marquee/hero",
-	"title": "Hero Image Marquee",
+	"name": "crixu/tiltwall",
+	"title": "Tiltwall",
 	"category": "design",
 	"icon": "images-alt2",
 	"description": "A full-bleed hero background of tilted, endlessly auto-scrolling image columns with an adjustable overlay. Place any blocks on top, like the Cover block.",
 	"keywords": [ "hero", "gallery", "background", "cover", "parallax" ],
-	"textdomain": "hero-image-marquee",
+	"textdomain": "crixu-tiltwall",
 	"supports": {
 		"align": [ "wide", "full" ],
 		"anchor": true,

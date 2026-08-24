@@ -1,4 +1,4 @@
-.hero-image-marquee {
+.crixu-tiltwall {
 	position: relative;
 	display: flex;
 	align-items: center;
@@ -8,7 +8,7 @@
 	background-color: #010210;
 }
 
-.hero-image-marquee__background {
+.crixu-tiltwall__background {
 	position: absolute;
 	inset: 0;
 	overflow: hidden;
@@ -18,19 +18,19 @@
 	padding: 0 1rem;
 }
 
-.hero-image-marquee.is-tilt-flat .hero-image-marquee__background {
-	transform: rotate( var( --hero-image-marquee-angle, 28deg ) ) scale( 2.2 );
+.crixu-tiltwall.is-tilt-flat .crixu-tiltwall__background {
+	transform: rotate( var( --crixu-tiltwall-angle, 28deg ) ) scale( 2.2 );
 }
 
-.hero-image-marquee.is-tilt-3d .hero-image-marquee__background {
-	transform: rotateX( calc( var( --hero-image-marquee-angle, 28deg ) * 1.0714 ) )
-		rotateY( calc( var( --hero-image-marquee-angle, 28deg ) * -0.5357 ) )
-		rotate( var( --hero-image-marquee-angle, 28deg ) )
+.crixu-tiltwall.is-tilt-3d .crixu-tiltwall__background {
+	transform: rotateX( calc( var( --crixu-tiltwall-angle, 28deg ) * 1.0714 ) )
+		rotateY( calc( var( --crixu-tiltwall-angle, 28deg ) * -0.5357 ) )
+		rotate( var( --crixu-tiltwall-angle, 28deg ) )
 		scale( 1.8 )
 		perspective( 980px );
 }
 
-.hero-image-marquee__column {
+.crixu-tiltwall__column {
 	position: relative;
 	flex: 1 1 0;
 	min-width: 0;
@@ -38,48 +38,48 @@
 	overflow: hidden;
 }
 
-.hero-image-marquee__track {
+.crixu-tiltwall__track {
 	display: grid;
 	gap: 1.25rem;
-	animation: hero-image-marquee-up var( --hero-image-marquee-speed, 30s ) linear infinite;
+	animation: crixu-tiltwall-up var( --crixu-tiltwall-speed, 30s ) linear infinite;
 	will-change: transform;
 }
 
-.hero-image-marquee__column--down .hero-image-marquee__track {
-	animation-name: hero-image-marquee-down;
+.crixu-tiltwall__column--down .crixu-tiltwall__track {
+	animation-name: crixu-tiltwall-down;
 }
 
-.hero-image-marquee__column:nth-child( 3n + 1 ) .hero-image-marquee__track {
-	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.15 );
+.crixu-tiltwall__column:nth-child( 3n + 1 ) .crixu-tiltwall__track {
+	animation-delay: calc( var( --crixu-tiltwall-speed, 30s ) * -0.15 );
 }
 
-.hero-image-marquee__column:nth-child( 3n + 2 ) .hero-image-marquee__track {
-	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.6 );
+.crixu-tiltwall__column:nth-child( 3n + 2 ) .crixu-tiltwall__track {
+	animation-delay: calc( var( --crixu-tiltwall-speed, 30s ) * -0.6 );
 }
 
-.hero-image-marquee__column:nth-child( 3n + 3 ) .hero-image-marquee__track {
-	animation-delay: calc( var( --hero-image-marquee-speed, 30s ) * -0.35 );
+.crixu-tiltwall__column:nth-child( 3n + 3 ) .crixu-tiltwall__track {
+	animation-delay: calc( var( --crixu-tiltwall-speed, 30s ) * -0.35 );
 }
 
-.hero-image-marquee__list {
+.crixu-tiltwall__list {
 	display: grid;
 	gap: 1.25rem;
 }
 
-.hero-image-marquee__item {
+.crixu-tiltwall__item {
 	aspect-ratio: 16 / 9;
 	border-radius: 0.75rem;
 	overflow: hidden;
 }
 
-.hero-image-marquee__image {
+.crixu-tiltwall__image {
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
 	display: block;
 }
 
-@keyframes hero-image-marquee-up {
+@keyframes crixu-tiltwall-up {
 	from {
 		transform: translateY( 0 );
 	}
@@ -88,7 +88,7 @@
 	}
 }
 
-@keyframes hero-image-marquee-down {
+@keyframes crixu-tiltwall-down {
 	from {
 		transform: translateY( -50% );
 	}
@@ -98,18 +98,18 @@
 }
 
 @media ( prefers-reduced-motion: reduce ) {
-	.hero-image-marquee__track {
+	.crixu-tiltwall__track {
 		animation: none;
 	}
 }
 
-.hero-image-marquee__overlay {
+.crixu-tiltwall__overlay {
 	position: absolute;
 	inset: 0;
 	z-index: 1;
 }
 
-.hero-image-marquee__content {
+.crixu-tiltwall__content {
 	position: relative;
 	z-index: 2;
 	width: 100%;
@@ -122,7 +122,7 @@
 	color: #fff;
 }
 
-.hero-image-marquee .components-placeholder {
+.crixu-tiltwall .components-placeholder {
 	position: relative;
 	z-index: 2;
 	width: 100%;

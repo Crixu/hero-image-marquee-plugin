@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Hero Image Marquee
+ * Plugin Name: Crixu Tiltwall
  * Plugin URI: https://github.com/crixu/hero-image-marquee-plugin
  * Description: Full-bleed hero sections with a parallax-style tilted, auto-scrolling image gallery background and a Cover-block-style overlay. Place any blocks on top.
  * Version: 1.0.0
@@ -10,20 +10,20 @@
  * Author URI: https://crixu.blog/plugins/
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: hero-image-marquee
+ * Text Domain: crixu-tiltwall
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HERO_IMAGE_MARQUEE_VERSION', '1.0.0' );
-define( 'HERO_IMAGE_MARQUEE_DIR', __DIR__ );
+define( 'CRIXU_TILTWALL_VERSION', '1.0.0' );
+define( 'CRIXU_TILTWALL_DIR', __DIR__ );
 
-add_action( 'init', 'hero_image_marquee_register_block' );
+add_action( 'init', 'crixu_tiltwall_register_block' );
 
-function hero_image_marquee_register_block() {
-	register_block_type( HERO_IMAGE_MARQUEE_DIR );
+function crixu_tiltwall_register_block() {
+	register_block_type( CRIXU_TILTWALL_DIR );
 }
 
 /**
@@ -36,7 +36,7 @@ function hero_image_marquee_register_block() {
  * @param int   $per_column_min Minimum images per column.
  * @return array<int, int[]> One array of attachment IDs per column.
  */
-function hero_image_marquee_distribute_images( $media_ids, $columns_count, $per_column_min = 6 ) {
+function crixu_tiltwall_distribute_images( $media_ids, $columns_count, $per_column_min = 6 ) {
 	$columns = array_fill( 0, $columns_count, array() );
 
 	if ( empty( $media_ids ) ) {
