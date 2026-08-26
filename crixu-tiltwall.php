@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Crixu Tiltwall
- * Plugin URI: https://github.com/crixu/hero-image-marquee-plugin
+ * Plugin URI: https://github.com/crixu/crixu-tiltwall
  * Description: Full-bleed hero sections with a parallax-style tilted, auto-scrolling image gallery background and a Cover-block-style overlay. Place any blocks on top.
  * Version: 1.0.0
  * Requires at least: 6.3

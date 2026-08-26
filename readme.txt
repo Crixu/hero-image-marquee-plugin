@@ -1,6 +1,6 @@
 === Crixu Tiltwall ===
 Contributors: crixu
-Plugin URI: https://github.com/crixu/hero-image-marquee-plugin
+Plugin URI: https://github.com/crixu/crixu-tiltwall
 Tags: hero, gallery block, background slider, parallax, cover block alternative
 Requires at least: 6.3
 Tested up to: 7.1
