@@ -69,6 +69,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 										array(
 											'loading' => 'lazy',
 											'class'   => 'crixu-tiltwall__image',
+											'sizes'   => '300px',
 										)
 									);
 									?>

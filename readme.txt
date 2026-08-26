@@ -5,7 +5,7 @@ Tags: hero, gallery block, background slider, parallax, cover block alternative
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,9 @@ Motion automatically stops for visitors with `prefers-reduced-motion` enabled, a
 3. No tilt — images scroll straight up/down with no rotation.
 
 == Changelog ==
+
+= 1.0.1 =
+* Set an explicit `sizes` attribute on hero background images instead of letting WordPress default it to ~100vw. Tiles render at roughly 150-300px, so the default was pulling the largest srcset candidate for every tile — fixing this cut ~636KB off a page with this block in a real-world audit.
 
 = 1.0.0 =
 * Initial release.
