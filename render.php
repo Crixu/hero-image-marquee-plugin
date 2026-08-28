@@ -18,10 +18,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 		: '3d';
 	$tilt_angle       = isset( $attributes['tiltAngle'] ) ? (float) $attributes['tiltAngle'] : 28;
 	$tilt_angle       = 'flat' === $tilt_style ? max( -20, min( 20, $tilt_angle ) ) : max( -40, min( 40, $tilt_angle ) );
-	$overlay_color    = ! empty( $attributes['overlayColor'] ) ? $attributes['overlayColor'] : '#010210';
+	$overlay_color    = ! empty( $attributes['overlayColor'] ) ? sanitize_hex_color( $attributes['overlayColor'] ) : null;
+	$overlay_color    = $overlay_color ? $overlay_color : '#010210';
 	$dim_ratio        = isset( $attributes['dimRatio'] ) ? max( 0, min( 100, (int) $attributes['dimRatio'] ) ) : 50;
 	$min_height       = isset( $attributes['minHeight'] ) ? (int) $attributes['minHeight'] : 100;
-	$min_height_unit  = ! empty( $attributes['minHeightUnit'] ) ? $attributes['minHeightUnit'] : 'vh';
+	$min_height_unit  = ! empty( $attributes['minHeightUnit'] ) && in_array( $attributes['minHeightUnit'], array( 'vh', 'px', '%', 'vw', 'rem', 'em' ), true )
+		? $attributes['minHeightUnit']
+		: 'vh';
 	$speed            = isset( $attributes['speed'] ) ? max( 5, (int) $attributes['speed'] ) : 30;
 	$media_ids        = ! empty( $attributes['mediaIds'] ) && is_array( $attributes['mediaIds'] )
 		? array_map( 'absint', $attributes['mediaIds'] )
